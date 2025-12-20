@@ -1,0 +1,30 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/todayFragment">
+
+    <fragment
+        android:id="@+id/todayFragment"
+        android:name="com.example.daytune.ui.today.TodayFragment"
+        android:label="Today" />
+
+    <fragment
+        android:id="@+id/checkInFragment"
+        android:name="com.example.daytune.ui.checkin.CheckInFragment"
+        android:label="Check-in" />
+
+    <fragment
+        android:id="@+id/todoFragment"
+        android:name="com.example.daytune.ui.todo.TodoFragment"
+        android:label="To-do" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.daytune.ui.history.HistoryFragment"
+        android:label="History" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.daytune.ui.profile.ProfileFragment"
+        android:label="Profile" />
+</navigation>
