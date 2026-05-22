@@ -1,3 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">DayTune</string>
+
+    <!-- Today -->
+    <string name="today_title">Todays Plan</string>
+
+    <string name="today_subtitle">Small steps. Big results ✨</string>
+
+    <!-- Labels -->
+    <string name="label_workout">Workout</string>
+    <string name="label_water">Water</string>
+    <string name="label_meals">Meals</string>
+    <string name="label_workload">Work / Study Load</string>
+    <string name="label_activities">Small Activities</string>
+    <string name="label_weather">Weather</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_workout">Workout</string>
+    <string name="cd_water">Water</string>
+    <string name="cd_meals">Meals</string>
+    <string name="cd_workload">Workload</string>
+    <string name="cd_activities">Activities</string>
+    <string name="cd_weather">Weather</string>
+    <string name="cd_profile_picture">Profile picture</string>
+
+    <!-- To-do -->
+    <string name="todo_delete">Delete</string>
+
+    <!-- Inputs -->
+    <string name="inputs_title">Quick inputs</string>
+    <string name="inputs_hint">Move the sliders - keep it quick</string>
+    <string name="energy_label">Energy (1-10)</string>
+    <string name="sleep_label">Sleep hours (0-12)</string>
+    <string name="time_label">Time available (minutes)</string>
+
+    <!-- Profile -->
+    <string name="profile_username_default">User Name</string>
+    <string name="profile_email_default">Email: user@example.com</string>
+    <string name="profile_phone_default">Phone: +123456789</string>
+    <string name="enable_reminders">Enable reminders</string>
+    <string name="weather_city">Weather city</string>
+    <string name="hint_city">Enter city</string>
+    <string name="logout">Logout</string>
+    <string name="personal_info">Personal info</string>
+    <string name="label_name">Name</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_age">Age</string>
+    <string name="theme_dark">Dark theme</string>
+    <string name="meal_label">Meals today</string>
+    <string name="study_label">Work / study today</string>
+    <string name="hobby_title">Pick a hobby (optional)</string>
+    <string name="sport_title">Pick a sport (optional)</string>
 </resources>

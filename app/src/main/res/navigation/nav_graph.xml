@@ -1,6 +1,7 @@
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/nav_graph"
+    xmlns:tools="http://schemas.android.com/tools"
     app:startDestination="@id/todayFragment">
 
     <fragment
@@ -11,7 +12,8 @@
     <fragment
         android:id="@+id/checkInFragment"
         android:name="com.example.daytune.ui.checkin.CheckInFragment"
-        android:label="Check-in" />
+        android:label="Check-in"
+        tools:layout="@layout/fragment_checkin"/>
 
     <fragment
         android:id="@+id/todoFragment"

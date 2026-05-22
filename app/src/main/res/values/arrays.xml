@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="mood_options">
+        <item>Happy</item>
+        <item>Neutral</item>
+        <item>Sad</item>
+        <item>Stressed</item>
+        <item>Tired</item>
+    </string-array>
+    <string-array name="food_preferences">
+        <item>None</item>
+        <item>Vegetarian</item>
+        <item>Vegan</item>
+        <item>High Protein</item>
+        <item>Low Carb</item>
+        <item>Healthy</item>
+        <item>Any</item>
+    </string-array>
+</resources>

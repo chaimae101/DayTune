@@ -31,6 +31,7 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
+        isCoreLibraryDesugaringEnabled = true
     }
 }
 
@@ -48,16 +49,24 @@ dependencies {
     implementation("androidx.navigation:navigation-fragment:2.7.7")
     implementation("androidx.navigation:navigation-ui:2.7.7")
 
-// ViewPager2 + RecyclerView (Check-in steps + lists)
+    // ViewPager2 + RecyclerView (Check-in steps + lists)
     implementation("androidx.viewpager2:viewpager2:1.1.0")
     implementation("androidx.recyclerview:recyclerview:1.3.2")
 
-// Room (local database) - Java uses annotationProcessor
+    // Room (local database) - Java uses annotationProcessor
     implementation("androidx.room:room-runtime:2.6.1")
     annotationProcessor("androidx.room:room-compiler:2.6.1")
+    implementation("com.kizitonwose.calendar:view:2.9.0")
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.4")
 
-// Retrofit (Weather API)
+    // Retrofit (Weather API)
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
 
+    // EmojiCompat (fix emoji rendering on devices/emulators without full emoji fonts)
+    implementation("androidx.emoji2:emoji2:1.4.0")
+    implementation("androidx.emoji2:emoji2-bundled:1.4.0")
+
+    // Google Play Services Location
+    implementation("com.google.android.gms:play-services-location:20.0.0")
 }

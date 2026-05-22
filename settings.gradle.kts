@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "DayTune"
 include(":app")
- 

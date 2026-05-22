@@ -1,9 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.DayTune" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <style name="Theme.DayTune" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dt_primary</item>
+        <item name="colorPrimaryVariant">@color/dt_primary_dark</item>
+        <item name="colorOnPrimary">@color/dt_on_primary</item>
+
+        <item name="colorSecondary">@color/dt_secondary</item>
+        <item name="colorOnSecondary">@color/dt_on_secondary</item>
+
+        <item name="android:colorBackground">@color/dt_background</item>
+        <item name="colorSurface">@color/dt_surface</item>
+        <item name="colorOnSurface">@color/dt_text</item>
+
+        <item name="android:statusBarColor">@color/dt_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- Rounded components -->
+        <item name="shapeAppearanceSmallComponent">@style/Shape.DayTune.RoundSmall</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.DayTune.RoundMedium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.DayTune.RoundLarge</item>
+
+        <!-- Default widget styles -->
+        <item name="materialButtonStyle">@style/Widget.DayTune.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.DayTune.Card</item>
+
+        <!-- Only keep this IF you actually created Widget.DayTune.Chip -->
+        <!-- <item name="chipStyle">@style/Widget.DayTune.Chip</item> -->
     </style>
 
-    <style name="Theme.DayTune" parent="Base.Theme.DayTune" />
+    <style name="Shape.DayTune.RoundSmall" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Shape.DayTune.RoundMedium" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Shape.DayTune.RoundLarge" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+
 </resources>
+

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_soft_gradient"
+    android:padding="16dp">
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Widget.DayTune.Card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:id="@+id/tvDate"
+                style="@style/Text.DayTune.H1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Thursday, December 18, 2025"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvUserGreeting"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👋 Hello"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvMood"
+                style="@style/Text.DayTune.H2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😊 Excellent (5/5)"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvEnergy"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Energy: 8/10"/>
+
+            <TextView
+                android:id="@+id/tvSleep"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sleep: 7 hours"/>
+
+            <TextView
+                android:id="@+id/tvMealStyle"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Meal style: Balanced"/>
+
+            <TextView
+                android:id="@+id/tvFocus"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Today: -"/>
+
+            <TextView
+                android:id="@+id/tvHobby"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hobby: -"/>
+
+            <TextView
+                android:id="@+id/tvSport"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sport: -"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                style="@style/Text.DayTune.H2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Plan"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvWorkout"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏃 Workout: Gym"/>
+
+            <TextView
+                android:id="@+id/tvWater"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💧 Water goal: 2.5 liters"/>
+
+            <TextView
+                android:id="@+id/tvWeather"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💧 Water goal: 2.5 liters"/>
+
+            <TextView
+                android:id="@+id/tvMeals"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍳 Meals: High protein options"/>
+
+            <TextView
+                android:id="@+id/tvWorkload"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📚 Workload: -"/>
+
+            <TextView
+                android:id="@+id/tvActivities"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✨ Activities: -"/>
+
+            <TextView
+                android:id="@+id/tvTags"
+                style="@style/Text.DayTune.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tags: happy, gym, productive"
+                android:layout_marginTop="16dp"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</ScrollView>

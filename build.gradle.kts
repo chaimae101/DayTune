@@ -1,4 +1,4 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
+// Top-level build file (root). Do NOT put android{} here.
 plugins {
     alias(libs.plugins.android.application) apply false
 }

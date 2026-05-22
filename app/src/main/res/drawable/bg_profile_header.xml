@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="22dp" />
+    <!-- A soft DayTune gradient: primary pink → sky blue → near-white -->
+    <gradient
+        android:angle="315"
+        android:startColor="#F04078"
+        android:centerColor="#38BDF8"
+        android:endColor="#F7F6FB" />
+</shape>
